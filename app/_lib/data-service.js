@@ -142,7 +142,7 @@ export async function getCountries() {
     "https://api.restcountries.com/countries/v5?limit=100&response_fields=names.common,flag.url_svg",
     {
       headers: {
-        Authorization: "Bearer rc_live_demo",
+        Authorization: `Bearer ${process.env.RESTCOUNTRIES_API_KEY}`,
       },
     },
   );
@@ -196,7 +196,7 @@ export async function createBooking(newBooking) {
 
 /////////////
 // UPDATE
-
+/*
 // The updatedFields is an object which should ONLY contain the updated data
 export async function updateGuest(id, updatedFields) {
   const { data, error } = await supabase
@@ -240,3 +240,4 @@ export async function deleteBooking(id) {
   }
   return data;
 }
+*/
