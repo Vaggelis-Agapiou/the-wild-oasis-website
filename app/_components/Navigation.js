@@ -3,7 +3,6 @@ import { auth } from "@/app/_lib/auth";
 
 export default async function Navigation() {
   const session = await auth();
-  console.log("User image URL:", session?.user?.image);
 
   return (
     <nav className="z-10 text-xl">
