@@ -80,6 +80,6 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Deployment
 
-The app is live at [the-wild-oasis-one-black.vercel.app](https://the-wild-oasis-one-black.vercel.app).
+The app is live at [the-wild-oasis-website-mu-puce.vercel.app](https://the-wild-oasis-website-mu-puce.vercel.app).
 
 Deployed via [Vercel](https://vercel.com). Pushes to `main` automatically trigger a new deployment.
